@@ -1,0 +1,89 @@
+{
+  "name": "davids-a-level-academy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "lucide-react": "^0.453.0",
+    "next": "^14",
+    "react": "^18",
+    "react-dom": "^18",
+    "recharts": "^2.12.7",
+    "tailwindcss": "^3"
+  }
+}
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+OPENAI_API_KEY=
+import type { Config } from "tailwindcss"
+
+export default {
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx}",
+    "./components/**/*.{js,ts,jsx,tsx}"
+  ],
+  theme: {
+    extend: {
+      colors: {
+        navy: "#0B1F3A",
+        primary: "#163B73",
+        accent: "#3B82F6"
+      }
+    }
+  },
+  plugins: []
+} satisfies Config
+import Link from "next/link"
+
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-navy text-white p-12">
+      <h1 className="text-6xl font-bold">
+        David's A Level Academy
+      </h1>
+
+      <p className="mt-4 text-xl">
+        Master Edexcel Biology, Chemistry & Physics
+      </p>
+
+      <div className="grid grid-cols-3 gap-6 mt-12">
+        <Link href="/biology">Biology</Link>
+        <Link href="/chemistry">Chemistry</Link>
+        <Link href="/physics">Physics</Link>
+      </div>
+    </main>
+  )
+}
+# David's A Level Academy
+
+A complete Edexcel STEM learning platform.
+
+## Features
+
+- Lecture videos
+- PPT downloads
+- Flashcards with English + Mandarin audio
+- Past papers
+- Analytics dashboard
+- AI tutor
+
+## Setup
+
+1. Install dependencies
+npm install
+
+2. Configure environment
+cp .env.example .env.local
+
+3. Run development server
+npm run dev
+https://davids-a-level-academy.vercel.app
+OPENAI_API_KEY=
