@@ -1,0 +1,35 @@
+{
+  "revision": "8ed288026e23958ad9dfa92d53ed773a8eee7125",
+  "files": [
+    {
+      "rfilename": "LFM2.5-1.2B-Instruct-Q4_0.gguf",
+      "blobId": "1eaa36ea1f0bfbe6cd053480a8977cc60e510849",
+      "size": 695751488,
+      "lfs": {
+        "sha256": "2ea801949d760cdf1a2cc04a54262c22c3c0c54f0769d57760c9adeb0e59233f",
+        "size": 695751488,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "LFM2.5-1.2B-Instruct-QAD-Q4_0.gguf",
+      "blobId": "a4df0d757cfe8eb5f4d3500c8b88a8390981296d",
+      "size": 695755488,
+      "lfs": {
+        "sha256": "bb741ebb106d543e9de114b843a3d3d73d51c74b5801e69da2abde821a0cb3e1",
+        "size": 695755488,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "d24c9208b10e63d317589bc8d6fc34967c3068d3",
+      "size": 10596
+    },
+    {
+      "rfilename": "leap/Q4_0.json",
+      "blobId": "1c349e51b95d34fe10b7c78cda18099c3cb44826",
+      "size": 1808
+    }
+  ]
+}

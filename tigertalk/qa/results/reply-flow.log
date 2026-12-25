@@ -1,0 +1,4 @@
+PASS one model request; caption, voice, replay and history use the validated reply
+PASS malformed drafts become clarification without a second model request
+PASS cancellation ignores stale generation
+PASS all single-pass browser regressions

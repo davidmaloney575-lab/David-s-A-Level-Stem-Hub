@@ -1,0 +1,11 @@
+{
+  "model": "LFM2.5-1.2B-Instruct-Q4_0",
+  "repository": "LiquidAI/LFM2.5-1.2B-Instruct-GGUF",
+  "revision": "8ed288026e23958ad9dfa92d53ed773a8eee7125",
+  "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct-GGUF/resolve/8ed288026e23958ad9dfa92d53ed773a8eee7125/LFM2.5-1.2B-Instruct-Q4_0.gguf",
+  "bytes": 695751488,
+  "sha256": "2ea801949d760cdf1a2cc04a54262c22c3c0c54f0769d57760c9adeb0e59233f",
+  "license_name": "lfm1.0",
+  "license_url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct-GGUF/resolve/8ed288026e23958ad9dfa92d53ed773a8eee7125/LICENSE",
+  "license_sha256": "5188f2b355da20647257a3156db5834c794e5fb5e6d8dc4d4cdbb3180e75b85b"
+}

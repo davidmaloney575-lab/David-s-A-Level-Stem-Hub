@@ -1,0 +1,10 @@
+/* Four main activities; original story scenes with David's current identity. */
+html body #playNav{grid-template-columns:repeat(4,minmax(0,1fr))}
+html body #panelContent canvas.davidBookArt{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;border-radius:5px;order:0;aspect-ratio:auto;margin:0}
+body #panelContent .storybookLeaf .davidBookArt{width:100%;height:auto;min-height:0;flex:0 1 auto;object-fit:contain}
+html body #panelContent button.shelfChoice{display:grid;grid-template-columns:clamp(72px,23vw,100px) minmax(0,1fr) 16px;grid-template-rows:auto;gap:10px;align-items:center;min-height:68px;text-align:left}
+html body #panelContent button.shelfChoice canvas.davidBookArt{grid-column:1;grid-row:1;display:block;width:100%;height:62px;min-height:0;object-fit:cover;border-radius:9px}
+html body #panelContent button.shelfChoice>span{grid-column:2;grid-row:1;min-width:0;padding:0;white-space:normal;overflow-wrap:normal}
+html body #panelContent button.shelfChoice::after{grid-column:3;grid-row:1;margin:0}
+@media(max-height:600px){html body #panelContent button.shelfChoice{grid-template-columns:72px minmax(0,1fr) 16px;min-height:57px;gap:8px}html body #panelContent button.shelfChoice canvas.davidBookArt{height:46px}}
+@media(max-height:520px) and (min-aspect-ratio:1/1){html body #panelContent .storybookLeaf canvas.davidBookArt{height:100%;width:100%;grid-column:1;grid-row:1}}

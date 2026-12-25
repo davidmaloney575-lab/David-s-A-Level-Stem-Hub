@@ -1,0 +1,14 @@
+{
+  "status": "source-tested-signing-pending",
+  "release_staging_assets": 512,
+  "javascript_syntax": "passed",
+  "model_identity_and_local_resource_references": "passed",
+  "topic_negation_context_and_pause_tests": "passed",
+  "conversation_browser_regressions": "passed with model/TTS test doubles",
+  "cheese_topic_prompt_and_two_sentence_delivery": "passed with simulated model response",
+  "actual_local_model_inference": "not run",
+  "new_speech_generation": "not run",
+  "phone_audio_listening_test": "not run",
+  "signed_apk": "not produced: original signing keystore unavailable",
+  "existing_artwork_and_narration": "preserved"
+}

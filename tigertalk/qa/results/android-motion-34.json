@@ -1,0 +1,8 @@
+{
+  "renderer": "Android lightweight frames",
+  "wave_frame_after_1s": 22,
+  "speed_check_frame": 22,
+  "skeletal_return_used": true,
+  "return_completed": true,
+  "rapid_interruption_errors": []
+}

@@ -1,0 +1,2 @@
+{'action': 'run', 'mouthChanges': 36, 'distinct': 23, 'min': 89759}
+PASS mouth movement across all actions; two new commands; idle repaint skip

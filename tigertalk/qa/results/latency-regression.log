@@ -1,0 +1,3 @@
+PASS: single-sentence early stop, two-sentence story, cancellation, incomplete rejection, cached shared prefix, multipart guidance
+PASS: keeps useful sentence after generic acknowledgment
+PASS: distress/privacy turns retain room for two sentences

@@ -1,0 +1,34 @@
+{
+  "hardware": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "threads": 4,
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "results": [
+    {
+      "variant": "2.6B: current two-pass",
+      "cases": 24,
+      "median_seconds": 4.801,
+      "median_first_token_seconds": 2.264,
+      "clarifications": 0
+    },
+    {
+      "variant": "2.6B: new single-pass",
+      "cases": 24,
+      "median_seconds": 2.984,
+      "median_first_token_seconds": 2.279,
+      "clarifications": 0
+    },
+    {
+      "variant": "1.2B: tested single-pass",
+      "cases": 24,
+      "median_seconds": 1.507,
+      "median_first_token_seconds": 0.958,
+      "clarifications": 0
+    }
+  ],
+  "smaller_model_deployed": false,
+  "reason": "The smaller model gave unsuitable privacy advice and guessed unseen details. Current 2.6B also has grounding weaknesses; this test is not a certification of safety or equivalent capability.",
+  "qad": "Download failed with timeout and HTTP 504; not tested in this run."
+}
